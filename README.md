@@ -1,4 +1,4 @@
-### Serverless Automation, Remote MCP Servers & Python Pipelines
+### J Aravindha Balan — Independent Web & Software Developer
 
 I build low-cost, production backend tools on Cloudflare Workers, D1, Python, and GitHub Actions.
 
